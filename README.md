@@ -11,8 +11,7 @@
 - 🎓 Recently graduated with a **Computer Science degree**.
 - 💻 Junior Software Developer with a deep interest in **AI, Computer Vision**, and **Cloud Architecture**.
 - ☁️ Actively studying for the **AWS Solutions Architect Associate** certification.
-- 📉 When I'm not coding, I'm exploring **S&P 500** investment strategies and financial tech.
-
+  
 ---
 
 ## 🛠️ Detailed Tech Stack
